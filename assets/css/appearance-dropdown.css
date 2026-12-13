@@ -1,0 +1,26 @@
+#navbar-main .theme-dropdown .dropdown-menu {
+  --appearance-shadow: rgba(0, 0, 0, 0.11);
+
+  /* The trigger is centered in the 60px navbar. */
+  top: calc(50% + 30px);
+  border-radius: 0 0 0.25rem 0.25rem;
+  box-shadow:
+    0 0.125rem 0.25rem var(--appearance-shadow),
+    inset 0 0.125rem 0.25rem -0.075rem var(--appearance-shadow);
+}
+
+.dark #navbar-main .theme-dropdown .dropdown-menu {
+  --appearance-shadow: rgba(255, 255, 255, 0.11);
+}
+
+/* Bridge the gap below the icon and widen under adjacent navbar links. */
+#navbar-main .theme-dropdown .dropdown-menu::before {
+  content: "";
+  position: absolute;
+  inset: auto 0 100%;
+  height: 20px;
+  clip-path: polygon(
+    calc(100% - 1.25rem) 0, 100% 0, 100% 100%,
+    0 100%, 0 60%, calc(100% - 1.25rem) 60%
+  );
+}
