@@ -1,0 +1,19 @@
+.cta-group .btn-primary:hover:not(:focus-visible) {
+  box-shadow: 0 0.25rem 0.65rem rgba(0, 39, 76, 0.24);
+}
+
+.dark .cta-group .btn-primary:is(:hover, :focus-visible) {
+  background-color: #7ccaff;
+  border-color: #7ccaff;
+}
+
+.dark .cta-group .btn-primary:hover:not(:focus-visible) {
+  box-shadow:
+    0 0.25rem 0.65rem rgba(0, 0, 0, 0.36),
+    0 0 0 1px rgba(124, 202, 255, 0.3);
+}
+
+.dark .cta-group .btn-primary:focus-visible {
+  outline: 2px solid #7ccaff;
+  outline-offset: 3px;
+}
