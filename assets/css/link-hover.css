@@ -1,5 +1,5 @@
 a:where(:any-link:not(.btn, .badge, .nav-link, .dropdown-item, .navbar-brand)) {
-  transition-duration: 450ms;
+  transition-duration: 350ms;
 }
 
 :where(body:not(.dark)) a:where(:any-link:not(.btn, .badge, .nav-link, .dropdown-item, .navbar-brand)) {
