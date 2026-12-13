@@ -12,15 +12,3 @@
 .dark #navbar-main .theme-dropdown .dropdown-menu {
   --appearance-shadow: rgba(255, 255, 255, 0.11);
 }
-
-/* Bridge the gap below the icon and widen under adjacent navbar links. */
-#navbar-main .theme-dropdown .dropdown-menu::before {
-  content: "";
-  position: absolute;
-  inset: auto 0 100%;
-  height: 20px;
-  clip-path: polygon(
-    calc(100% - 1.25rem) 0, 100% 0, 100% 100%,
-    0 100%, 0 60%, calc(100% - 1.25rem) 60%
-  );
-}
