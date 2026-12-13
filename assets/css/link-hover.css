@@ -1,5 +1,6 @@
 :root {
   --light-link-hover-color: #1674c1;
+  --dark-link-hover-color: #7ccaff;
 }
 
 a:where(:any-link:not(.btn, .badge, .nav-link, .dropdown-item, .navbar-brand)) {
@@ -10,10 +11,12 @@ a:where(:any-link:not(.btn, .badge, .nav-link, .dropdown-item, .navbar-brand)) {
   color: #004a80;
 }
 
-a:any-link:not(:where(.btn, .badge, .nav-link, .dropdown-item, .navbar-brand)):is(:hover, :focus-visible) {
+a:any-link:not(:where(.btn, .badge, .nav-link, .dropdown-item, .navbar-brand)):is(:hover, :focus-visible),
+#navbar-main .navbar-brand:is(:hover, :focus-visible) {
   color: var(--light-link-hover-color);
 }
 
-.dark a:any-link:not(:where(.btn, .badge, .nav-link, .dropdown-item, .navbar-brand)):is(:hover, :focus-visible) {
-  color: #7ccaff;
+.dark a:any-link:not(:where(.btn, .badge, .nav-link, .dropdown-item, .navbar-brand)):is(:hover, :focus-visible),
+.dark #navbar-main .navbar-brand:is(:hover, :focus-visible) {
+  color: var(--dark-link-hover-color);
 }
