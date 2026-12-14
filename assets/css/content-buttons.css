@@ -1,12 +1,13 @@
 .dark .btn-outline-primary {
-  color: #bbdefb;
+  --outline-button-accent: #bbdefb;
+  color: var(--outline-button-accent);
   border-color: currentColor;
 }
 
 .dark .btn-outline-primary:not(.disabled, :disabled):is(:hover, :focus-visible, :active) {
   color: #23252f;
-  background-color: var(--dark-link-hover-color);
-  border-color: var(--dark-link-hover-color);
+  background-color: var(--outline-button-accent);
+  border-color: var(--outline-button-accent);
 }
 
 .dark .btn-outline-primary:focus-visible {
